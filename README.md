@@ -1,4 +1,4 @@
-# NEXORA v10.2 — Portable project
+# NEXORA v1 — Portable project
 
 ## Open
 1. Extract the entire ZIP into a single folder. Do not open HTML inside the ZIP preview.
