@@ -1,0 +1,587 @@
+{
+  "method": "Chromium set_content using exact distributed root HTML; no CSS/JS injection. Navigation blocked by administrator policy. Static relative links verified.",
+  "link_count": 171,
+  "missing_links": [],
+  "renders": [
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "START-HERE.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 1440,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "activation.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "artifacts.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 1440,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "competitors.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 1440,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "feedback.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "forgot.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 1440,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "index.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "knowledge.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 1440,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "new.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "reset.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 1440,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "revenue.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "search.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "settings.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "signin.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "signup.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 1440,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "sprint.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "verify.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "welcome.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 1440,
+      "send": [],
+      "page": "workspace.html",
+      "viewport": "desktop",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "START-HERE.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 390,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "activation.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "artifacts.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 390,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "competitors.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 390,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "feedback.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "forgot.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 390,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "index.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "knowledge.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 390,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "new.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "reset.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 390,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "revenue.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "search.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "settings.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "signin.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "signup.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 3,
+      "composer": true,
+      "bodyWidth": 390,
+      "send": [
+        [
+          20,
+          20
+        ]
+      ],
+      "page": "sprint.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "verify.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "welcome.html",
+      "viewport": "mobile",
+      "errors": []
+    },
+    {
+      "overflow": false,
+      "background": "rgb(20, 23, 28)",
+      "styles": 1,
+      "composer": false,
+      "bodyWidth": 390,
+      "send": [],
+      "page": "workspace.html",
+      "viewport": "mobile",
+      "errors": []
+    }
+  ],
+  "interaction_checks": {
+    "invalid_otp": "pass",
+    "resend_demo_code": "pass",
+    "mobile_send_thinking_stop": "pass"
+  },
+  "dynamic_route_targets": {
+    "search": [
+      "activation.html",
+      "artifacts.html",
+      "competitors.html",
+      "feedback.html",
+      "index.html",
+      "knowledge.html",
+      "new.html",
+      "revenue.html",
+      "search.html",
+      "settings.html",
+      "sprint.html"
+    ],
+    "artifacts": [
+      "activation.html",
+      "artifacts.html",
+      "competitors.html",
+      "feedback.html",
+      "index.html",
+      "knowledge.html",
+      "new.html",
+      "revenue.html",
+      "search.html",
+      "settings.html",
+      "sprint.html"
+    ],
+    "signin": [
+      "forgot.html",
+      "new.html",
+      "reset.html",
+      "signin.html",
+      "signup.html",
+      "verify.html",
+      "welcome.html"
+    ],
+    "signup": [
+      "new.html",
+      "reset.html",
+      "signin.html",
+      "verify.html",
+      "welcome.html"
+    ],
+    "forgot": [
+      "new.html",
+      "reset.html",
+      "signin.html",
+      "verify.html",
+      "welcome.html"
+    ],
+    "reset": [
+      "new.html",
+      "reset.html",
+      "signin.html",
+      "verify.html",
+      "welcome.html"
+    ],
+    "verify": [
+      "new.html",
+      "reset.html",
+      "signin.html",
+      "signup.html",
+      "verify.html",
+      "welcome.html"
+    ],
+    "workspace": [
+      "new.html",
+      "reset.html",
+      "signin.html",
+      "verify.html",
+      "welcome.html"
+    ],
+    "settings": [
+      "activation.html",
+      "artifacts.html",
+      "competitors.html",
+      "feedback.html",
+      "index.html",
+      "knowledge.html",
+      "new.html",
+      "revenue.html",
+      "search.html",
+      "settings.html",
+      "signin.html",
+      "sprint.html"
+    ]
+  }
+}
